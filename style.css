@@ -1,0 +1,241 @@
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  background: black;
+
+}
+
+
+
+.video {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100dvh;
+  /* <-- change to this */
+
+  object-fit: cover;
+  z-index: -1;
+}
+
+.content {
+
+  color: white;
+
+}
+
+.intro-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding-top: 50px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+
+
+.text-intro {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(0, 0, 0, 0.137);
+  border-radius: 20px;
+}
+
+.profile-image {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 50%;
+
+}
+
+.name {
+  font-size: 50px;
+  font-weight: 700;
+  margin-top: 20px;
+  font-family: "Raleway";
+  color: #34D399;
+}
+
+.description {
+  font-size: 24px;
+  font-weight: 500;
+  margin-top: 10px;
+  font-family: "Raleway";
+
+}
+
+.social-icons {
+  display: flex;
+  flex-direction: row;
+
+  gap: 25px;
+  justify-content: center;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+
+}
+
+/* Skills section */
+
+.skill-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  max-width: 600px;
+  margin: auto;
+
+  justify-content: center;
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(18, 53, 172, 0.4);
+  padding: 15px;
+  border-radius: 20px;
+  backdrop-filter: blur(6px);
+
+  min-width: 350px;
+}
+
+.skill-picture {
+  width: 60px;
+  height: 60px;
+}
+
+.skill-information {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.skill-title {
+  font-size: 26px;
+  font-weight: 500;
+  font-family: "Raleway";
+  text-align: center;
+  margin: 0;
+  padding-bottom: 18px;
+}
+
+.skill-h1 {
+  font-size: 42px;
+  font-weight: 700;
+  font-family: "Raleway";
+  text-align: center;
+  color: rgb(208, 221, 236);
+  background-color: rgba(0, 0, 0, 0.212);
+  margin: 0;
+  padding-top: 70px;
+  padding-bottom: 45px;
+
+}
+
+.skill-description {
+  font-size: 18px;
+  font-weight: 400;
+  font-family: "Raleway";
+}
+
+/*work section*/
+
+.worked-section {
+  margin-top: 120px;
+  text-align: center;
+}
+
+.worked-title {
+  color: rgb(208, 221, 236);
+  font-size: 42px;
+  font-family: "Raleway";
+  margin-bottom: 40px;
+}
+
+.worked-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.worked-card {
+  background: rgba(0, 0, 0, 0.35);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(6px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.worked-logo {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  border-radius: 50%;
+
+}
+
+
+.worked-name {
+  font-family: "Raleway";
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.worked-button {
+  text-decoration: none;
+  background: #34D399;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-family: "Raleway";
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.worked-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(52, 211, 153, 0.4);
+}
+
+
+
+html,
+body {
+  height: 100%;
+}
+
+
+/* Responsive Design */
+@media (max-width: 915px) {
+
+  /* Stack Skills */
+  .skill-section {
+    grid-template-columns: 1fr;
+  }
+
+  /* Stack Worked With */
+  .worked-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Fix Background Video */
+  .video {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+  }
+
+}
